@@ -197,13 +197,9 @@ footer a{padding:8px 0}footer a:hover{color:var(--rot)}
     <a class="karte offen" href="https://tastyrob123.github.io/tastystudios/contact.html" target="_blank" rel="noopener"><span class="fenster"><i></i><i></i><i></i><em>ihr-haus.de</em></span><span class="text"><b>Ihre Website?</b><span>Erzählen Sie uns von Ihrem Haus</span></span><i class="knauf"><svg viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></i></a>
    </div>
   </div>
-  <div class="schluss">
-    <a class="wa kontakt insta auf" href="https://www.instagram.com/tasty_studios2026/" target="_blank" rel="noopener">Instagram<i class="knauf"><svg viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></i></a>
-    <a class="wa kontakt auf" href="https://tastyrob123.github.io/tastystudios/contact.html" target="_blank" rel="noopener">Projekt starten<i class="knauf"><svg viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></i></a>
-  </div>
   <section class="post auf"><div><h2>Post aus dem Studio</h2><p>Neue Arbeiten, neue Werkzeuge und was wir über Gäste und KI lernen. Direkt in Ihr Postfach.</p></div>
     <form id="post"><label><span>E-Mail</span><input name="mail" type="email" autocomplete="email" required placeholder="name@ihr-haus.de"></label><button type="submit" class="wa">Anmelden<i class="knauf"><svg viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></i></button>
-    <p class="hin" aria-live="polite">Die Anmeldung öffnet eine Nachricht in Ihrem Mailprogramm an robert@tasty-studios.de. Abmelden geht jederzeit mit einer kurzen Antwort.</p></form></section>
+    <p class="hin" aria-live="polite">Die Anmeldung öffnet eine Nachricht in Ihrem Mailprogramm an robert@tastystudios.de. Abmelden geht jederzeit mit einer kurzen Antwort.</p></form></section>
   <footer><a href="https://tastyrob123.github.io/tastystudios/legal.html">Impressum</a><a href="https://tastyrob123.github.io/tastystudios/legal.html#privacy">Datenschutz</a></footer>
 </main>
 <script>
@@ -232,7 +228,7 @@ footer a{padding:8px 0}footer a:hover{color:var(--rot)}
   vor.addEventListener('click',function(){band.scrollTo({left:band.scrollWidth,behavior:'smooth'})});
   /* Newsletter: derselbe Weg wie auf der Agentur-Seite */
   document.getElementById('post').addEventListener('submit',function(e){e.preventDefault();var m=this.mail.value.trim();if(!m)return;
-    location.href='mailto:robert@tasty-studios.de?subject='+encodeURIComponent('Newsletter-Anmeldung')+'&body='+encodeURIComponent('Bitte nehmen Sie mich in den Newsletter von Tasty Studios auf.\n\n'+m)});
+    location.href='mailto:robert@tastystudios.de?subject='+encodeURIComponent('Newsletter-Anmeldung')+'&body='+encodeURIComponent('Bitte nehmen Sie mich in den Newsletter von Tasty Studios auf.\n\n'+m)});
   /* Titelmotive durchschalten, nur mit ?wahl */
   if(/[?&]wahl/.test(location.search)){var M=[['tuer','Haustür'],['bar','Bar'],['tisch','Tisch am Fenster'],['dach','Lange Tafel'],['haus','Haus am Wasser']],n=0,z=document.createElement('div');z.className='wz';z.innerHTML='<button aria-label="Zurück">←</button><span></span><button aria-label="Weiter">→</button>';document.body.appendChild(z);
     var zeig=function(d){n=(n+d+M.length)%M.length;document.querySelector('.motiv source').srcset='bild/hero-'+M[n][0]+'-klein.webp';document.querySelector('.motiv img').src='bild/hero-'+M[n][0]+'.webp';z.children[1].textContent=M[n][1]+' · '+(n+1)+' / '+M.length};zeig(0);
